@@ -233,11 +233,5 @@ Visit http://localhost:3000
 - Monitoring: Sentry + Vercel Analytics
 - Backups: Automated via Supabase PITR
 
-## 👤 Author
-
-**Hussam Shahin**  
-[LinkedIn](https://www.linkedin.com/in/hussamshahin) | [GitHub](https://github.com/SamShahinDev)
-
----
 
 **Status:** Active production deployment | Built under commercial contract for Crowned Gladiator Enterprises LLC | Portfolio demonstration showcasing enterprise-grade service management system development.
